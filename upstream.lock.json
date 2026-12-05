@@ -34,6 +34,14 @@
       ],
       "scope": "SetDefaultState, strategy board sharing and text input signatures, two Beastmaster addon layouts, and the map discovery layout checked against CN 2026.11.03"
     },
+    "clientStructsCn759": {
+      "repository": "https://github.com/aers/FFXIVClientStructs.git",
+      "commits": [
+        "cdeda6ec46aec3bfc5e01ac5c3e1555552c67455",
+        "7a01d7b1af981801f11367ee0c7e939bb9d9dc1a"
+      ],
+      "scope": "Strategy board start sharing and real-time update, and UI mode signatures verified against CN 2026.11.25"
+    },
     "cnCultureAliases": {
       "repository": "https://github.com/OtterCorp/Dalamud.git",
       "commit": "dca7257f4ef03b3b5eb8873ba98717930c70942f",

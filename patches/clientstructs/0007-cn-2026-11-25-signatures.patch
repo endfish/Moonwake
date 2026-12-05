@@ -1,0 +1,30 @@
+diff --git a/FFXIVClientStructs/FFXIV/Client/UI/Misc/TofuHelper.cs b/FFXIVClientStructs/FFXIV/Client/UI/Misc/TofuHelper.cs
+--- a/FFXIVClientStructs/FFXIV/Client/UI/Misc/TofuHelper.cs
++++ b/FFXIVClientStructs/FFXIV/Client/UI/Misc/TofuHelper.cs
+@@ -9,12 +9,12 @@ public unsafe partial struct TofuHelper {
+     [FieldOffset(0x10)] public TofuHelperData* Data;
+ 
+-    [MemberFunction("E8 ?? ?? ?? ?? E9 ?? ?? ?? ?? 48 8B 07 48 8B CF FF 90 ?? ?? ?? ?? 48 8B D6 48 8B 48 ?? E8 ?? ?? ?? ?? EB")]
++    [MemberFunction("E8 ?? ?? ?? ?? EB ?? 48 8B 07 48 8B CF FF 90 ?? ?? ?? ?? 48 8B D6")]
+     public partial void HandleStartSharingPacket(ServerIpcSegment<TofuStartSharingPacket>* packet);
+ 
+     [MemberFunction("E8 ?? ?? ?? ?? 66 0F 6F 05 ?? ?? ?? ?? 48 8D 8B")]
+     public partial void HandleStopSharingPacket(ServerIpcSegment<TofuStopSharingPacket>* packet);
+ 
+-    [MemberFunction("E8 ?? ?? ?? ?? EB ?? 48 8B 07 48 8B CF FF 90 ?? ?? ?? ?? 48 8B D6")]
++    [MemberFunction("E8 ?? ?? ?? ?? E9 ?? ?? ?? ?? 48 8B 07 48 8B CF FF 90 ?? ?? ?? ?? 48 8B D6 48 8B 48 ?? E8 ?? ?? ?? ?? E9")]
+     public partial void HandleRealTimeUpdatePacket(ServerIpcSegment<TofuRealTimeUpdatePacket>* packet);
+ 
+     [MemberFunction("48 83 EC ?? 4C 8B 51 ?? 4D 85 D2 0F 84")]
+diff --git a/FFXIVClientStructs/FFXIV/Client/UI/RaptureAtkModule.cs b/FFXIVClientStructs/FFXIV/Client/UI/RaptureAtkModule.cs
+--- a/FFXIVClientStructs/FFXIV/Client/UI/RaptureAtkModule.cs
++++ b/FFXIVClientStructs/FFXIV/Client/UI/RaptureAtkModule.cs
+@@ -85,7 +85,7 @@ public unsafe partial struct RaptureAtkModule {
+     [MemberFunction("E8 ?? ?? ?? ?? 49 89 9E ?? ?? ?? ?? 49 89 5E")]
+     public partial bool ChangeUIScene(GameUIScene scene);
+ 
+-    [MemberFunction("48 89 5C 24 ?? 57 48 83 EC ?? 0F BF 81 ?? ?? ?? ?? 8B FA")]
++    [MemberFunction("E8 ?? ?? ?? ?? ?? ?? ?? 48 8B CB FF 50 ?? 48 8B 7C 24 ?? 33 D2")]
+     public partial bool ChangeUiMode(uint uiMode); // TODO: fix capitalization -> ChangeUIMode, use GameUIMode enum
+ 
+     [MemberFunction("E8 ?? ?? ?? ?? 0F BE 4E 30")]

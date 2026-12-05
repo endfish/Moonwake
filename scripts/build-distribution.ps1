@@ -4,8 +4,8 @@ param(
     [Parameter(Mandatory)][string]$AssetDirectory,
     [Parameter(Mandatory)][string]$RuntimeDirectory,
     [Parameter(Mandatory)][string]$OutputDirectory,
-    [string]$ReleaseId = '0.2.0-preview.5',
-    [string[]]$SupportedGameVersions = @('2026.11.03.0000.0000')
+    [string]$ReleaseId = '0.2.0-preview.6',
+    [string[]]$SupportedGameVersions = @('2026.11.25.0000.0000')
 )
 $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path -Parent $PSScriptRoot
